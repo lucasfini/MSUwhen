@@ -1,0 +1,13 @@
+[0;1;31m×[0m mongod.service - MongoDB Database Server
+     Loaded: loaded (]8;;file://ip-172-31-39-105/usr/lib/systemd/system/mongod.service/usr/lib/systemd/system/mongod.service]8;;; [0;1;32menabled[0m; preset: [0;1;32menabled[0m)
+     Active: [0;1;31mfailed[0m (Result: exit-code) since Thu 2025-06-19 19:03:31 UTC; 16min ago
+   Duration: 3.679s
+       Docs: ]8;;https://docs.mongodb.org/manualhttps://docs.mongodb.org/manual]8;;
+    Process: 548 ExecStart=/usr/bin/mongod --config /etc/mongod.conf [0;1;31m(code=exited, status=48)[0m
+   Main PID: 548 (code=exited, status=48)
+        CPU: 106ms
+
+Jun 19 19:03:27 ip-172-31-39-105 systemd[1]: Started mongod.service - MongoDB Database Server.
+Jun 19 19:03:30 ip-172-31-39-105 mongod[548]: {"t":{"$date":"2025-06-19T19:03:30.247Z"},"s":"I",  "c":"CONTROL",  "id":7484500, "ctx":"main","msg":"Environment variable MONGODB_CONFIG_OVERRIDE_NOFORK == 1, overriding \"processManagement.fork\" to false"}
+Jun 19 19:03:31 ip-172-31-39-105 systemd[1]: [0;1;39m[0;1;31m[0;1;39mmongod.service: Main process exited, code=exited, status=48/n/a[0m
+Jun 19 19:03:31 ip-172-31-39-105 systemd[1]: [0;1;38;5;185m[0;1;39m[0;1;38;5;185mmongod.service: Failed with result 'exit-code'.[0m
